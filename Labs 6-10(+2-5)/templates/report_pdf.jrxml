@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Шаблон № 1 (для PDF): синяя шапка, таблица Автор | Название | Год | Наличие -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd"
+              name="report_pdf" pageWidth="595" pageHeight="842" columnWidth="515"
+              leftMargin="40" rightMargin="40" topMargin="40" bottomMargin="40"
+              whenNoDataType="AllSectionsNoDetail">
+    <style name="base" isDefault="true" fontName="DejaVu Sans" fontSize="11"
+           pdfFontName="DejaVu Sans" pdfEncoding="Identity-H" isPdfEmbedded="true"/>
+    <queryString language="xPath"><![CDATA[/booklist/book]]></queryString>
+    <field name="author" class="java.lang.String"><fieldDescription><![CDATA[@author]]></fieldDescription></field>
+    <field name="title" class="java.lang.String"><fieldDescription><![CDATA[@title]]></fieldDescription></field>
+    <field name="year" class="java.lang.String"><fieldDescription><![CDATA[@year]]></fieldDescription></field>
+    <field name="have" class="java.lang.String"><fieldDescription><![CDATA[@have]]></fieldDescription></field>
+    <title>
+        <band height="70">
+            <rectangle>
+                <reportElement mode="Opaque" backcolor="#006699" x="0" y="0" width="515" height="60"/>
+                <graphicElement><pen lineWidth="0.0"/></graphicElement>
+            </rectangle>
+            <staticText>
+                <reportElement mode="Transparent" forecolor="#FFFFFF" x="15" y="10" width="360" height="40"/>
+                <textElement verticalAlignment="Middle"><font size="24" isBold="true"/></textElement>
+                <text><![CDATA[Отчёт]]></text>
+            </staticText>
+            <staticText>
+                <reportElement mode="Transparent" forecolor="#FFFFFF" x="300" y="35" width="205" height="20"/>
+                <textElement textAlignment="Right"><font size="12"/></textElement>
+                <text><![CDATA[Каталог библиотеки]]></text>
+            </staticText>
+        </band>
+    </title>
+    <columnHeader>
+        <band height="24">
+            <staticText>
+                <reportElement mode="Opaque" backcolor="#E0E8F0" x="0" y="0" width="180" height="22"/>
+                <textElement verticalAlignment="Middle"><font isBold="true"/></textElement>
+                <text><![CDATA[ Автор]]></text>
+            </staticText>
+            <staticText>
+                <reportElement mode="Opaque" backcolor="#E0E8F0" x="180" y="0" width="200" height="22"/>
+                <textElement verticalAlignment="Middle"><font isBold="true"/></textElement>
+                <text><![CDATA[Название]]></text>
+            </staticText>
+            <staticText>
+                <reportElement mode="Opaque" backcolor="#E0E8F0" x="380" y="0" width="70" height="22"/>
+                <textElement verticalAlignment="Middle"><font isBold="true"/></textElement>
+                <text><![CDATA[Год]]></text>
+            </staticText>
+            <staticText>
+                <reportElement mode="Opaque" backcolor="#E0E8F0" x="450" y="0" width="65" height="22"/>
+                <textElement verticalAlignment="Middle"><font isBold="true"/></textElement>
+                <text><![CDATA[Наличие]]></text>
+            </staticText>
+        </band>
+    </columnHeader>
+    <detail>
+        <band height="22">
+            <textField>
+                <reportElement x="0" y="0" width="180" height="20"/>
+                <textElement verticalAlignment="Middle"/>
+                <textFieldExpression class="java.lang.String"><![CDATA[" " + $F{author}]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement x="180" y="0" width="200" height="20"/>
+                <textElement verticalAlignment="Middle"/>
+                <textFieldExpression class="java.lang.String"><![CDATA[$F{title}]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement x="380" y="0" width="70" height="20"/>
+                <textElement verticalAlignment="Middle"/>
+                <textFieldExpression class="java.lang.String"><![CDATA[$F{year}]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement x="450" y="0" width="65" height="20"/>
+                <textElement verticalAlignment="Middle"/>
+                <textFieldExpression class="java.lang.String"><![CDATA[$F{have}]]></textFieldExpression>
+            </textField>
+            <line>
+                <reportElement x="0" y="21" width="515" height="1" forecolor="#B0B0B0"/>
+            </line>
+        </band>
+    </detail>
+    <pageFooter>
+        <band height="24">
+            <textField pattern="dd.MM.yyyy">
+                <reportElement x="0" y="4" width="200" height="18"/>
+                <textElement/>
+                <textFieldExpression class="java.util.Date"><![CDATA[new java.util.Date()]]></textFieldExpression>
+            </textField>
+            <textField>
+                <reportElement x="315" y="4" width="200" height="18"/>
+                <textElement textAlignment="Right"/>
+                <textFieldExpression class="java.lang.String"><![CDATA["Стр. " + $V{PAGE_NUMBER}]]></textFieldExpression>
+            </textField>
+        </band>
+    </pageFooter>
+</jasperReport>
