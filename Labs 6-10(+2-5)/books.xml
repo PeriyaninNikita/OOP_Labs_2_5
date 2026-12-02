@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<booklist>
+  <book author="Александр Дюма" title="Три мушкетёра" year="1844" have="Есть"/>
+  <book author="Александр Дюма" title="Граф Монте-Кристо" year="1846" have="Есть"/>
+  <book author="Лев Толстой" title="Война и мир" year="1869" have="Есть"/>
+  <book author="Лев Толстой" title="Анна Каренина" year="1877" have="Есть"/>
+  <book author="Лев Толстой" title="Воскресение" year="1899" have="Есть"/>
+  <book author="Лев Толстой" title="Детство" year="1852" have="Есть"/>
+  <book author="Фёдор Достоевский" title="Идиот" year="1869" have="Есть"/>
+  <book author="Фёдор Достоевский" title="Братья Карамазовы" year="1880" have="Есть"/>
+  <book author="Фёдор Достоевский" title="Бесы" year="1872" have="Есть"/>
+  <book author="Фёдор Достоевский" title="Подросток" year="1875" have="Есть"/>
+  <book author="Фёдор Достоевский" title="Белые ночи" year="1848" have="Есть"/>
+  <book author="Антон Чехов" title="Вишнёвый сад" year="1904" have="Есть"/>
+  <book author="Антон Чехов" title="Палата № 6" year="1892" have="Есть"/>
+  <book author="Антон Чехов" title="Три сестры" year="1901" have="Нет"/>
+  <book author="Антон Чехов" title="Дама с собачкой" year="1899" have="Есть"/>
+  <book author="Иван Тургенев" title="Отцы и дети" year="1862" have="Есть"/>
+  <book author="Иван Тургенев" title="Рудин" year="1856" have="Есть"/>
+  <book author="Иван Тургенев" title="Дворянское гнездо" year="1859" have="Нет"/>
+  <book author="Иван Тургенев" title="Записки охотника" year="1852" have="Есть"/>
+  <book author="Николай Гоголь" title="Мёртвые души" year="1842" have="Есть"/>
+  <book author="Николай Гоголь" title="Ревизор" year="1836" have="Нет"/>
+  <book author="Николай Гоголь" title="Шинель" year="1842" have="Есть"/>
+  <book author="Николай Гоголь" title="Тарас Бульба" year="1835" have="Нет"/>
+  <book author="Александр Пушкин" title="Евгений Онегин" year="1833" have="Есть"/>
+  <book author="Александр Пушкин" title="Капитанская дочка" year="1836" have="Есть"/>
+  <book author="Александр Пушкин" title="Пиковая дама" year="1834" have="Есть"/>
+  <book author="Михаил Лермонтов" title="Герой нашего времени" year="1840" have="Есть"/>
+  <book author="Михаил Лермонтов" title="Мцыри" year="1840" have="Нет"/>
+  <book author="Иван Гончаров" title="Обломов" year="1859" have="Есть"/>
+  <book author="Иван Гончаров" title="Обыкновенная история" year="1847" have="Есть"/>
+  <book author="Александр Грибоедов" title="Горе от ума" year="1833" have="Есть"/>
+  <book author="Николай Лесков" title="Левша" year="1881" have="Есть"/>
+  <book author="Михаил Булгаков" title="Мастер и Маргарита" year="1967" have="Есть"/>
+  <book author="Михаил Булгаков" title="Собачье сердце" year="1925" have="Есть"/>
+  <book author="Михаил Булгаков" title="Белая гвардия" year="1925" have="Есть"/>
+  <book author="Михаил Булгаков" title="Роковые яйца" year="1925" have="Есть"/>
+  <book author="Михаил Шолохов" title="Тихий Дон" year="1940" have="Есть"/>
+  <book author="Михаил Шолохов" title="Поднятая целина" year="1932" have="Есть"/>
+  <book author="Борис Пастернак" title="Доктор Живаго" year="1957" have="Есть"/>
+  <book author="Александр Солженицын" title="Один день Ивана Денисовича" year="1962" have="Есть"/>
+  <book author="Александр Солженицын" title="Архипелаг ГУЛАГ" year="1973" have="Есть"/>
+  <book author="Евгений Замятин" title="Мы" year="1924" have="Есть"/>
+  <book author="Максим Горький" title="Мать" year="1906" have="Нет"/>
+  <book author="Максим Горький" title="На дне" year="1902" have="Есть"/>
+  <book author="Владимир Набоков" title="Лолита" year="1955" have="Есть"/>
+  <book author="Аркадий и Борис Стругацкие" title="Пикник на обочине" year="1972" have="Есть"/>
+  <book author="Аркадий и Борис Стругацкие" title="Трудно быть богом" year="1964" have="Есть"/>
+  <book author="Иван Бунин" title="Тёмные аллеи" year="1946" have="Нет"/>
+  <book author="Николай Островский" title="Как закалялась сталь" year="1934" have="Есть"/>
+  <book author="Николай Некрасов" title="Кому на Руси жить хорошо" year="1877" have="Есть"/>
+  <book author="Александр Куприн" title="Гранатовый браслет" year="1911" have="Нет"/>
+  <book author="Венедикт Ерофеев" title="Москва — Петушки" year="1973" have="Есть"/>
+  <book author="Сергей Довлатов" title="Заповедник" year="1983" have="Есть"/>
+  <book author="Виктор Гюго" title="Отверженные" year="1862" have="Нет"/>
+  <book author="Виктор Гюго" title="Собор Парижской Богоматери" year="1831" have="Есть"/>
+  <book author="Оноре де Бальзак" title="Отец Горио" year="1835" have="Есть"/>
+  <book author="Гюстав Флобер" title="Госпожа Бовари" year="1857" have="Есть"/>
+  <book author="Стендаль" title="Красное и чёрное" year="1830" have="Есть"/>
+  <book author="Жюль Верн" title="Двадцать тысяч лье под водой" year="1870" have="Нет"/>
+  <book author="Жюль Верн" title="Таинственный остров" year="1875" have="Есть"/>
+  <book author="Антуан де Сент-Экзюпери" title="Маленький принц" year="1943" have="Нет"/>
+  <book author="Альбер Камю" title="Посторонний" year="1942" have="Есть"/>
+  <book author="Джордж Оруэлл" title="1984" year="1949" have="Есть"/>
+  <book author="Джордж Оруэлл" title="Скотный двор" year="1945" have="Есть"/>
+  <book author="Олдос Хаксли" title="О дивный новый мир" year="1932" have="Есть"/>
+  <book author="Рэй Брэдбери" title="451 градус по Фаренгейту" year="1953" have="Есть"/>
+  <book author="Герберт Уэллс" title="Машина времени" year="1895" have="Нет"/>
+  <book author="Герберт Уэллс" title="Война миров" year="1898" have="Нет"/>
+  <book author="Артур Конан Дойл" title="Собака Баскервилей" year="1902" have="Есть"/>
+  <book author="Артур Конан Дойл" title="Этюд в багровых тонах" year="1887" have="Есть"/>
+  <book author="Агата Кристи" title="Убийство в Восточном экспрессе" year="1934" have="Есть"/>
+  <book author="Агата Кристи" title="Десять негритят" year="1939" have="Есть"/>
+  <book author="Эрнест Хемингуэй" title="Старик и море" year="1952" have="Есть"/>
+  <book author="Эрнест Хемингуэй" title="Прощай, оружие!" year="1929" have="Нет"/>
+  <book author="Фрэнсис Скотт Фицджеральд" title="Великий Гэтсби" year="1925" have="Нет"/>
+  <book author="Марк Твен" title="Приключения Тома Сойера" year="1876" have="Есть"/>
+  <book author="Марк Твен" title="Приключения Гекльберри Финна" year="1884" have="Есть"/>
+  <book author="Джек Лондон" title="Мартин Иден" year="1909" have="Есть"/>
+  <book author="Джек Лондон" title="Белый Клык" year="1906" have="Есть"/>
+  <book author="Чарльз Диккенс" title="Большие надежды" year="1861" have="Есть"/>
+  <book author="Чарльз Диккенс" title="Оливер Твист" year="1838" have="Есть"/>
+  <book author="Джейн Остин" title="Гордость и предубеждение" year="1813" have="Есть"/>
+  <book author="Шарлотта Бронте" title="Джейн Эйр" year="1847" have="Есть"/>
+  <book author="Оскар Уайльд" title="Портрет Дориана Грея" year="1890" have="Нет"/>
+  <book author="Роберт Льюис Стивенсон" title="Остров сокровищ" year="1883" have="Есть"/>
+  <book author="Даниэль Дефо" title="Робинзон Крузо" year="1719" have="Есть"/>
+  <book author="Джонатан Свифт" title="Путешествия Гулливера" year="1726" have="Есть"/>
+  <book author="Льюис Кэрролл" title="Алиса в Стране чудес" year="1865" have="Нет"/>
+  <book author="Джон Р. Р. Толкин" title="Властелин колец" year="1954" have="Есть"/>
+  <book author="Джон Р. Р. Толкин" title="Хоббит" year="1937" have="Есть"/>
+  <book author="Дж. Д. Сэлинджер" title="Над пропастью во ржи" year="1951" have="Есть"/>
+  <book author="Харпер Ли" title="Убить пересмешника" year="1960" have="Нет"/>
+  <book author="Габриэль Гарсиа Маркес" title="Сто лет одиночества" year="1967" have="Нет"/>
+  <book author="Франц Кафка" title="Процесс" year="1925" have="Нет"/>
+  <book author="Франц Кафка" title="Замок" year="1926" have="Есть"/>
+  <book author="Эрих Мария Ремарк" title="Три товарища" year="1936" have="Есть"/>
+  <book author="Эрих Мария Ремарк" title="На Западном фронте без перемен" year="1929" have="Есть"/>
+  <book author="Умберто Эко" title="Имя розы" year="1980" have="Нет"/>
+  <book author="Станислав Лем" title="Солярис" year="1961" have="Нет"/>
+  <book author="Фрэнк Герберт" title="Дюна" year="1965" have="Есть"/>
+</booklist>
